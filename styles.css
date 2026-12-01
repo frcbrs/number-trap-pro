@@ -1052,11 +1052,13 @@ dialog::backdrop {
   box-shadow: 0 4px 18px rgba(229,63,145,.18);
   transition: background .16s,box-shadow .16s,transform .16s;
 }
-.header-pdf:hover {
-  background: #ff7ab3;
-  border-color: #ff7ab3;
-  box-shadow: 0 6px 20px rgba(229,63,145,.32);
-  transform: translateY(-1px);
+@media (hover: hover) and (pointer: fine) {
+  .header-pdf:hover {
+    background: var(--pink);
+    border-color: var(--pink);
+    box-shadow: 0 6px 20px rgba(229, 63, 145, .32);
+    transform: translateY(-1px);
+  }
 }
 .header-pdf:active {
   transform: translateY(0);
@@ -1108,10 +1110,12 @@ dialog::backdrop {
   box-shadow: 0 5px 18px rgba(229,63,145,.14);
   white-space: nowrap;
 }
-#regolamento .rules-pdf:hover {
-  background: #ff7ab3;
-  border-color: #ff7ab3;
-  box-shadow: 0 7px 23px rgba(229,63,145,.26);
+@media (hover: hover) and (pointer: fine) {
+  #regolamento .rules-pdf:hover {
+    background: var(--pink);
+    border-color: var(--pink);
+    box-shadow: 0 7px 23px rgba(229, 63, 145, .26);
+  }
 }
 @media (max-width:720px) {
   #regolamento .rules-pdf {
