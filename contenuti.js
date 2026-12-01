@@ -255,7 +255,7 @@ window.NUMBER_TRAP_DATA = {
       "name": "MINUS 10",
       "count": 2,
       "category": "Speciale",
-      "effect": "Sottrae 10 al totale.",
+      "effect": "Sottrae 10 (dieci) al totale.",
       "details": "• Può essere giocata soltanto quando il totale è maggiore o uguale a 10 (dieci).\n• Se viene pescata per effetto di una MYSTERY quando il totale è inferiore a 10 (dieci), viene scartata come non utilizzabile.",
       "image": "assets/carte/minus-10.webp"
     },
@@ -264,7 +264,7 @@ window.NUMBER_TRAP_DATA = {
       "name": "COCOA MINUS",
       "count": 1,
       "category": "Speciale",
-      "effect": "Sottrae 23 al totale.",
+      "effect": "Sottrae 23 (ventitré) al totale.",
       "details": "• Può essere giocata soltanto quando il totale è maggiore o uguale a 23 (ventitré).\n• Se viene pescata per effetto di una MYSTERY quando il totale è inferiore a 23 (ventitré), viene scartata come non utilizzabile.",
       "image": "assets/carte/cocoa-minus.webp"
     },
@@ -273,7 +273,7 @@ window.NUMBER_TRAP_DATA = {
       "name": "COCOA START",
       "count": 1,
       "category": "Speciale",
-      "effect": "Porta il totale esattamente a 23.",
+      "effect": "Porta il totale a 23 (ventitré).",
       "details": "È utilizzabile in qualsiasi momento, indipendentemente dal valore corrente del totale.",
       "image": "assets/carte/cocoa-start.webp"
     },
@@ -283,7 +283,7 @@ window.NUMBER_TRAP_DATA = {
       "count": 1,
       "category": "Speciale",
       "effect": "Azzera il totale.",
-      "details": "Carta speciale: riporta il totale a 0.",
+      "details": "Carta speciale: riporta il totale a 0 (zero).",
       "image": "assets/carte/reset.webp"
     },
     {
