@@ -291,7 +291,7 @@ button:focus-visible,a:focus-visible,input:focus-visible {
   margin: 0 0 12px;
   color: var(--navy);
 }
-.section-heading p:not(.eyebrow),.extra-section p {
+ .section-heading p:not(.eyebrow),.extra-section p:not(.eyebrow) {
   color: var(--muted);
   margin: 0;
   line-height: 1.8;
