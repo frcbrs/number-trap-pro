@@ -256,7 +256,7 @@ window.NUMBER_TRAP_DATA = {
       "count": 2,
       "category": "Speciale",
       "effect": "Sottrae 10 al totale.",
-      "details": "• Può essere giocata soltanto se il totale è almeno 10.\n• Se viene pescata per effetto di una MYSTERY quando il totale è inferiore a 10 (dieci), viene scartata come non utilizzabile.",
+      "details": "• Può essere giocata soltanto quando il totale è maggiore o uguale a 10 (dieci).\n• Se viene pescata per effetto di una MYSTERY quando il totale è inferiore a 10 (dieci), viene scartata come non utilizzabile.",
       "image": "assets/carte/minus-10.webp"
     },
     {
