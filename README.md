@@ -1,4 +1,4 @@
-# Number Trap Pro
+# NUMBER TRAP PRO
 
 Sito statico senza librerie esterne, adatto a GitHub Pages.
 
