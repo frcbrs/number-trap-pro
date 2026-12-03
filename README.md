@@ -8,7 +8,7 @@ Sito statico senza librerie esterne, adatto a GitHub Pages.
 - `contenuti.js`: regole, descrizioni carte e casi speciali; modificabile senza riscrivere il sito.
 - `app.js`: schede, ricerca e filtri.
 - `assets/`: immagini, favicon e loghi. Le scritte del marchio in Nusar sono convertite in grafica vettoriale; non sono inclusi file di font.
-- `Number_Trap_Pro_Designed_by_FRCBRS_Rulebook.pdf`: regolamento in versione pdf.
+- `Number_Trap_Pro_Designed_by_FRCBRS_Regolamento_IT.pdf`: regolamento in versione pdf in italiano.
 
 ## Pubblicazione GitHub Pages
 1. Crea un account su https://github.com se non lo hai.
