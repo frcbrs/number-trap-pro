@@ -16,7 +16,7 @@ Sito statico senza librerie esterne, adatto a GitHub Pages.
 3. Nella pagina del repository, usa `Add file` → `Upload files` e trascina i contenuti estratti dello ZIP.
 4. Conferma il caricamento (commit su `main`).
 5. `Settings` → `Pages` → `Build and deployment` → `Source: Deploy from a branch` → branch `main`, cartella `/(root)` → `Save`.
-6. Apri l'indirizzo `https://FRCBRS.github.io/number-trap-pro`.
+6. Apri l'indirizzo `https://frcbrs.github.io/number-trap-pro`.
 
 **Non stampare il QR finché l'indirizzo definitivo non è stato verificato** su più dispositivi; una volta stampato, mantieni invariati nome dell'account e repository.
 
@@ -24,6 +24,3 @@ Sito statico senza librerie esterne, adatto a GitHub Pages.
 - Per aggiornare il testo online, modifica `contenuti.js` nel repository: l'URL della homepage rimane invariato.
 - Le due immagini di Standard e Deluxe sono provvisorie (`assets/carte/retro.webp`): potrai sostituirle con foto vere aggiornando gli `src` nell'HTML.
 - Il PDF è separato dai contenuti online: se un giorno ne creerai uno nuovo, dovrai sostituire il file con lo stesso nome o aggiornare i due collegamenti HTML.
-
-## Nota editoriale
-La sezione FAQ contiene ancora l'avviso di bozza che avevi deciso di mantenere; potrai sostituirlo quando vorrai. Per pubblicare il sito e condividere il QR, considera se tenerlo visibile al pubblico.
