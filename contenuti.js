@@ -283,7 +283,7 @@ window.NUMBER_TRAP_DATA = {
       "count": 1,
       "category": "Speciale",
       "effect": "Azzera il totale.",
-      "details": "Carta speciale: riporta il totale a 0 (zero).",
+      "details": "Carta speciale che riporta il totale a 0 (zero).",
       "image": "assets/carte/reset.webp"
     },
     {
