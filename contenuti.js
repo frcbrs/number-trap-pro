@@ -193,7 +193,7 @@ window.NUMBER_TRAP_DATA = {
       "count": 1,
       "category": "Speciale",
       "effect": "Permette di scambiare tutta la propria mano con quella di un altro giocatore.",
-      "details": "• Entrambi i giocatori devono avere 5 (cinque) carte prima dello scambio.\n• Chi attiva TRAP pesca quanto necessario prima dello scambio.\n• Durante una DOUBLE, se TRAP è la prima carta, la seconda deve essere scelta dalla nuova mano.\n• Può coinvolgere anche un giocatore che deve saltare il turno per MISSION TO THE MOON.",
+      "details": "• Entrambi i giocatori devono avere 5 (cinque) carte prima dello scambio.\n• Chi attiva TRAP pesca quanto necessario prima dello scambio.\n• Durante una DOUBLE, se TRAP è la prima carta, la seconda deve essere scelta dalla nuova mano.\n• Può coinvolgere anche un giocatore che deve saltare il turno per l'effetto di MISSION TO THE MOON.",
       "image": "assets/carte/trap.webp"
     },
     {
