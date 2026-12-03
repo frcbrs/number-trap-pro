@@ -229,7 +229,7 @@ window.NUMBER_TRAP_DATA = {
       "count": 2,
       "category": "Speciale",
       "effect": "Fa pescare e giocare subito la prima carta del mazzo.",
-      "details": "• La carta pescata viene, di norma, attivata immediatamente.\n• Se la carta pescata è speciale e non utilizzabile per i suoi requisiti, viene scartata nella pila delle carte giocate senza applicare il suo effetto e si continua a pescare fino alla prima carta utilizzabile.\n• Si possono concatenare due MISTERY consecutivamente.",
+      "details": "• La carta pescata viene, di norma, attivata immediatamente.\n• Se la carta pescata è speciale e non utilizzabile per i suoi requisiti, viene scartata nella pila delle carte giocate senza applicare il suo effetto e si continua a pescare fino alla prima carta utilizzabile.\n• Si possono concatenare due MYSTERY consecutivamente.",
       "image": "assets/carte/mystery.webp"
     },
     {
