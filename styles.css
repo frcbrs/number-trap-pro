@@ -1632,7 +1632,7 @@ dialog::backdrop {
   outline-offset: 2px;
 }
 .contact-form .btn {
-  justify-self: start;
+  justify-self: end;
 }
 .contact-privacy {
   margin: 0;
