@@ -183,7 +183,7 @@ button:focus-visible,a:focus-visible,input:focus-visible {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 20px;
+  gap: 8px;
   padding: 13px 21px;
   border-radius: 11px;
   font-size: 13px;
